@@ -1,5 +1,7 @@
 # AI SaaS Automation Platform
 
+> **📌 Portfolio version:** this project is a portfolio version of the kind of system I build for companies. Client data is confidential and can't be shared publicly, so it is built on non-confidential data that mirrors a real business scenario — the data used is described in this README.
+
 AI SaaS Automation Platform is a full-stack automation product where users can build workflows that connect external events, APIs, AI, Slack, Gmail, and business logic without writing code for every task. It is designed like a focused Zapier-style workflow builder, but with first-class AI nodes powered by OpenAI.
 
 The platform lets a user drag workflow nodes onto a canvas, connect them in the order they should run, configure each step, then execute the workflow manually or through a webhook endpoint. When the workflow runs, the backend queues the job, processes every node in order, records logs, stores outputs, tracks AI token usage, and streams live execution progress back to the dashboard.
